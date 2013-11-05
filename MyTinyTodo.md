@@ -1,6 +1,6 @@
 This is a clone of the original [MyTinyTodo](http://www.mytinytodo.net/) by Max Pozdeev.
 
-MyTinyTodo is a self-hosted Todo-List which convinces by its simplicity. It allows to maintain several different lists, you can assign tags, priorities and due dates to certain tasks.
+MyTinyTodo is a self-hosted todo-List which convinces by its simplicity. It allows to maintain several different lists, you can assign tags, priorities and due dates to certain tasks.
 
 I used it myself for a long time and decided to fork the project in order to implement some stuff I missed in the original version.
 
