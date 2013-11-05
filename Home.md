@@ -5,8 +5,7 @@ MyTinyTodo is a self-hosted Todo-List which convinces by its simplicity. It allo
 I used it myself for a long time and decided to fork the project in order to implement some stuff I missed in the original version.
 
 
-Novelties
-------
+### Novelties
 
 * **Username/Password**
     Instead of just using a password I introduced a user name. I also implemented a login-interface, so you're free to store your credentials in your browser.
@@ -16,15 +15,12 @@ Novelties
     I introduced an API. Currently, this API just allows the import of items via mail.
 
 
-State
-------
+### State
 This version is still under development. Feel free to try it, it should be somewhat stable, but don't be surprised if certain features look ugly ;-)
 Moreover, if you want to help me or have further feature requests don't hesitate to contact me!
 
 
-Usage
-------
-
+### Usage
 * [Installation](Installation)
    * [Update from MyTinyTodo](Update from MyTinyTodo)
 * [API](API)
