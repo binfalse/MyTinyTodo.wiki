@@ -1,0 +1,1 @@
+The local API is an PHP script in your MyTinyTodo installation.
