@@ -1,0 +1,1 @@
+Please find some [instructions](http://www.mytinytodo.net/faq.php#install) at the original project, since the installation process didn't change. I'll probably update this site in the future to include some more information.
