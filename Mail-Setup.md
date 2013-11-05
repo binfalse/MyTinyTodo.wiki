@@ -36,3 +36,25 @@ Omit this step if you're fine with sending mails to `youruser@yourserver.tld`. B
 
 Afterwards run newaliases to deploy this new configuration. Congratulations, now all mails sent to `todo@yourserver.tld` will end up as a new task in your MyTinyTodo instance!
 Of course, that's quite risky. Somebody might guess the mail address `todo@yourserver.tld`, so I recommend to create an alias containing a unique pin, e.g. `todo7193@yourserver.tld`. It's still convenient if you save this mail address to your address book, but the chance that other people create stupid tasks for you is fairly small.
+
+### Use It
+
+Just send an email to the previously configured mail address and it will by default be added as a todo item to the list `MailImport`. However, you can change the list and also define a priority and a due date and add some tags. To give you an example have a look at the following mail:
+
+    To: todo@your.server.tld
+    Subject: My New TodoItem
+    some more text
+    
+    to describe this todo item
+    
+    priority:1
+    tags:someTag1,someTag2
+    duedate:nextweek
+    list:myNewList
+
+This mail will end up as a todo item in the list `myNewList`. The task will get the name `My New TodoItem` and it will have a priority of `1`. Moreover, the tags `someTag1` and `someTag2` will be assigned to that task and and it will be due to next week. Other valid values for the duedate argument are `today`, `tomorrow`, `nextweek`, `nextmonth` or a date of the format `Y-m-d` (e.g. `2013-10-27`).
+If there isn't already a list called `myNewList` it will automagically be created.
+
+The result may then look like this:
+
+![MyTinyTodo Result](http://binfalse.de/wp-content/uploads/2013/11/mytinytodo-example.png)
