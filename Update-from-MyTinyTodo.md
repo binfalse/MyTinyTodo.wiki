@@ -1,0 +1,1 @@
+I just support the Update from the latest version of the original MyTinyTodo! Thus, if you're hosting a version <1.4.2 you should update to the original 1.4.2 that I've forked before you go through the following steps!
