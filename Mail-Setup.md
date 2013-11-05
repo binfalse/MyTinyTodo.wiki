@@ -1,5 +1,15 @@
 This version of MyTinyTodo is able to create Todo tasks by sending a mail. That's fairly easy, you just need to configure your mail server to execute `mytinitodo_api.php` of your installation. Since procmail is quite common to process mails, I'll show you how to setup procmail to forward mails of a specific user. If you're using something different you need to find a way yourself, but I'm sure there are lots of tutorials out there to help you. If you have some interesting workarounds feel free to share it with others in the comments.
 
+### Install mailparse
+
+To parse mails you need to install [mailparse](http://pecl.php.net/package/mailparse). If you have `php5-dev` installed you can simply call the following:
+
+    pecl install mailparse
+
+If the package is successfully installed, activate it by adding the following line to your `php.ini` (e.g. in `/etc/php5/cli/php.ini`):
+
+    extension=mailparse.so
+
 ### Create a new User
 
 You need to create a new user. All mails to that user will afterwards end up as a task in your Todo list. If you're on a *nix use this command as a template to create a user todo:
